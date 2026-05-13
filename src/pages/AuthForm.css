@@ -1,0 +1,123 @@
+.auth-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.auth-card__header {
+  margin-bottom: 1.75rem;
+}
+
+.auth-card__header p {
+  margin-top: 0.4rem;
+  font-size: 0.9rem;
+}
+
+.auth-card__footer {
+  text-align: center;
+  margin-top: 1.25rem;
+  font-size: 0.875rem;
+  color: var(--ink-3);
+}
+
+.auth-card__footer a {
+  color: var(--teal-dark);
+  font-weight: 500;
+}
+
+.auth-card__demo {
+  font-size: 0.8rem;
+  color: var(--ink-3);
+  text-align: center;
+  line-height: 1.7;
+}
+
+.auth-card__demo ul {
+  list-style: none;
+  margin: 4px 0;
+}
+
+/* shared form-group — also used by ArticleForm */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink-2);
+  letter-spacing: 0.02em;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 0.9rem;
+  color: var(--ink);
+  background: var(--surface);
+  transition: border-color 0.15s, box-shadow 0.15s;
+  outline: none;
+  width: 100%;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(10, 147, 150, 0.14);
+}
+
+.form-group input:disabled,
+.form-group textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Buttons — global */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s, opacity 0.15s;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary { background: var(--accent); color: #fff; }
+.btn--primary:hover:not(:disabled) { background: var(--accent-hover); }
+
+.btn--teal { background: var(--teal); color: #fff; }
+.btn--teal:hover:not(:disabled) { background: var(--teal-dark); }
+
+.btn--ghost { background: var(--surface-3); color: var(--ink-2); }
+.btn--ghost:hover:not(:disabled) { color: var(--ink); }
+
+.btn--danger { background: var(--danger-bg); color: var(--danger); }
+.btn--danger:hover:not(:disabled) { background: var(--danger-border); }
+
+.btn--outline { background: transparent; border: 1px solid var(--border-strong); color: var(--ink-2); }
+.btn--outline:hover:not(:disabled) { background: var(--surface-3); }
+
+.btn--sm { padding: 6px 12px; font-size: 0.8rem; }
+.btn--full { width: 100%; }
